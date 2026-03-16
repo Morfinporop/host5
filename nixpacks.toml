@@ -1,5 +1,5 @@
 [phases.setup]
-nixPkgs = ["nodejs_20", "openjdk17"]
+nixPkgs = ["nodejs_20", "openjdk16"]
 
 [phases.install]
 cmds = ["npm ci"]
